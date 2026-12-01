@@ -1,0 +1,4 @@
+Dataset,Total_Customers,Retained_Customers,Churned_Customers,Retained_Percentage,Churned_Percentage
+Original,8000,6560,1440,82.0,18.0
+Training,6400,5248,1152,82.0,18.0
+Testing,1600,1312,288,82.0,18.0

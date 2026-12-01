@@ -1,0 +1,4 @@
+Model,Accuracy Before (%),Accuracy After (%),Precision Before (%),Precision After (%),Recall Before (%),Recall After (%),F1 Before,F1 After,ROC-AUC Before,ROC-AUC After,Best CV F1,Best Parameters
+Logistic Regression,85.88,85.88,72.79,72.79,34.38,34.38,0.467,0.467,0.8567,0.8567,0.4591,"{'classifier__C': 1, 'classifier__solver': 'lbfgs'}"
+Decision Tree,78.5,76.19,39.71,40.57,37.5,69.44,0.3857,0.5122,0.625,0.7934,0.4861,"{'classifier__criterion': 'gini', 'classifier__max_depth': 5, 'classifier__min_samples_leaf': 5, 'classifier__min_samples_split': 2}"
+Random Forest,84.06,81.56,73.91,48.97,17.71,57.99,0.2857,0.531,0.8206,0.8169,0.529,"{'classifier__n_estimators': 200, 'classifier__min_samples_leaf': 2, 'classifier__max_features': 'log2', 'classifier__max_depth': 10}"
